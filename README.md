@@ -40,8 +40,9 @@ python -m venv .venv
 .\.venv\Scripts\python manage.py runserver
 ```
 
-Open http://localhost:8000 — recipes at `/admin` (the dev database already has
-user `admin` / password `cookbook`; change it or create your own).
+Open [the Meal Plan](http://localhost:8000/) and sign in with the username
+and password you chose during `createsuperuser`. A fresh database has no
+preconfigured account. Use the same login for [Django admin](http://localhost:8000/admin/).
 
 On macOS/Linux replace `.\.venv\Scripts\` with `.venv/bin/`.
 
